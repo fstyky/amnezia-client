@@ -87,7 +87,7 @@ jobs:
         path: client/translations
         retention-days: 7
 
-# ------------------------------------------------------
+#  ------------------------------------------------------
 
   Build-Windows:
     runs-on: windows-latest
